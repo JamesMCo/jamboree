@@ -38,3 +38,5 @@ For the curious, here are the changes that necessitate releases for different ve
   - `net.minecraft.client.gui.Gui.displayScoreboardSidebar()` is moved to `net.minecraft.client.gui.Hud.displayScoreboardSidebar()`
 - **`26.2` -> `26.3`**
   - `org.lwjgl.glfw.GLFW` usage is replaced by `org.lwjgl.sdl.SDLVideo`
+- **`26.3` -> `26.4`**
+  - `SimpleSoundInstance.forUI()` no longer takes a `SoundEvent` as a parameter, instead requiring a `Holder<SoundEvent>`
