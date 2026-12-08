@@ -16,10 +16,12 @@ import net.minecraft.ChatFormatting
 import net.minecraft.client.Minecraft
 import net.minecraft.client.gui.screens.Screen
 import net.minecraft.client.resources.sounds.SimpleSoundInstance
+import net.minecraft.client.resources.sounds.SoundInstance
 import net.minecraft.sounds.SoundEvent
 import net.minecraft.network.chat.Component
 import net.minecraft.network.chat.Style
 import net.minecraft.resources.Identifier
+import net.minecraft.sounds.SoundSource
 import uk.mrjamesco.jamboree.Jamboree.Companion.logger
 import uk.mrjamesco.jamboree.compactfishing.FishingMessageHandler
 import uk.mrjamesco.jamboree.compactfishing.FishingMessageHandlers
@@ -214,7 +216,11 @@ class Config {
                             // Method signature of .play() changed in 1.21.5 to include a return type of PlayResult,
                             // so for the sake of compatibility, delaying the sound by 1 tick is *fine*.
                             Minecraft.getInstance().soundManager.playDelayed(
-                                SimpleSoundInstance.forUI(pendingChatDingNotificationSound, pendingChatDingPitch, pendingChatDingVolume),
+                                SimpleSoundInstance(pendingChatDingNotificationSound.location, SoundSource.UI,
+                                    pendingChatDingVolume, pendingChatDingPitch, SoundInstance.createUnseededRandom(),
+                                    false, 0, SoundInstance.Attenuation.NONE,
+                                    0.0, 0.0, 0.0, true
+                                ),
                                 1
                             )
                         }

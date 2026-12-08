@@ -27,8 +27,11 @@ jobs:
           - branch: "26.2"
             version: "26.2"
             java: "25"
-          - branch: "main"
+          - branch: "26.3"
             version: "26.3"
+            java: "25"
+          - branch: "main"
+            version: "26.4"
             java: "25"
 
     steps:
