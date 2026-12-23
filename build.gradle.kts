@@ -47,6 +47,7 @@ dependencies {
 
     implementation(libs.fabric.kotlin)
     implementation(libs.fabric.api)
+    implementation(libs.mccfishingmessages)
     implementation(libs.modmenu)
     implementation(libs.noxesium)
     implementation(libs.yacl)
@@ -64,6 +65,7 @@ tasks {
         filesMatching("fabric.mod.json") {
             expand(getProperties() + mutableMapOf(
                 "version" to project.version,
+                "mccfishingmessages_version" to libs.mccfishingmessages.get(),
                 "minecraft_version" to libs.versions.minecraft.get(),
                 "fabric_kotlin_version" to libs.versions.fabric.kotlin.get(),
                 "fabric_loader_version" to libs.versions.fabric.loader.get(),
