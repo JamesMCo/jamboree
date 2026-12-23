@@ -19,16 +19,16 @@ jobs:
             mccfishingmessages: true
             noxesium: true
           - version: "26.1"
-            mccfishingmessages: false
+            mccfishingmessages: true
             noxesium: true
           - version: "26.2"
-            mccfishingmessages: false
+            mccfishingmessages: true
             noxesium: true
           - version: "26.3"
-            mccfishingmessages: false
+            mccfishingmessages: true
             noxesium: true
           - version: "26.4"
-            mccfishingmessages: false
+            mccfishingmessages: true
             noxesium: true
       max-parallel: 1 # Guarantee versions are published in this order
 
