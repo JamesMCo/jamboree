@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "package": "uk.mrjamesco.jamboree.mixins.mccfishingmessages",
+  "mixins": [],
+  "client": [
+    "FishingChatBoxChatMessageMixin",
+    "FishingChatBoxMixin",
+    "MCCFishingMessagesModMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
